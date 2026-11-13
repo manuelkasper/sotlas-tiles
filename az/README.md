@@ -24,6 +24,8 @@ One gzip-compressed `.geojson.gz` file per SOTA association, named with the asso
   U.S. Geological Survey 3D Elevation Program (3DEP)
 * **LA**  
   Kartverket Nasjonal detaljert høydemodell (NDH) DTM, native 1 m grid
+* **LX**  
+  Administration du cadastre et de la topographie (ACT) LiDAR 2024, 0.5 m
 * **OE**  
   BEV ALS DTM data (spatial resolution 1 m, accuracy generally ± 0.5 m, may vary in high altitude)
 * **OK**  
