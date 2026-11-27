@@ -32,6 +32,10 @@ One gzip-compressed `.geojson.gz` file per SOTA association, named with the asso
   5th Generation Digital Relief Model of the Czech Republic, an official high-precision digital geographic dataset managed by the Czech Office for Surveying, Mapping and Cadastre (ČÚZK) created by airborne laser scanning (LIDAR)
 * **OM**  
   LiDAR DTM data (spatial resolution 20 m)
+* **ON**
+  - Service public de Wallonie, MNT 2021-2022, 0.5 m, absolute vertical accuracy about 0.12 m. Licence CC BY 4.0, attribution "Crédits : Service public de Wallonie".
+  - Digitaal Vlaanderen, DHMV II DTM 1 m, RMSEz 0.05 m or better. Flemish model licence for free reuse v1.0, attribution "Bron: Digitaal Vlaanderen".
+  - Across the borders: ON/ON-006 La Croix Scaille extends into France (IGN LiDAR HD, Licence Ouverte 2.0, "© IGN"), and ON/ON-009 Iverst into Germany (Geobasis NRW DGM1, dl-de/zero-2-0, no attribution required).
 * **SP**  
   1 m resolution Digital Terrain Model (NMT) from the Head Office of Geodesy and Cartography (GUGiK), derived from LiDAR surveys (EVRF2007 vertical reference)
 * **VE, VO, VY2**  
