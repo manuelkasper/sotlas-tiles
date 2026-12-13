@@ -4,10 +4,14 @@ One gzip-compressed `.geojson.gz` file per SOTA association, named with the asso
 
 ## Source data
 
+* **CT**  
+  LiDAR de Portugal continental, MDT-50cm
 * **DL, DM**  
   Höhendaten Deutschland DGM1
 * **ER**  
   1 arc-second SRTM data
+* **ES**  
+  Eesti maapinna kõrgusmudel (DTM), 1 m
 * **F, FL**  
   IGN RGE ALTI Digital Terrain Model 1m
 * **G**  
@@ -36,6 +40,10 @@ One gzip-compressed `.geojson.gz` file per SOTA association, named with the asso
   - Service public de Wallonie, MNT 2021-2022, 0.5 m, absolute vertical accuracy about 0.12 m. Licence CC BY 4.0, attribution "Crédits : Service public de Wallonie".
   - Digitaal Vlaanderen, DHMV II DTM 1 m, RMSEz 0.05 m or better. Flemish model licence for free reuse v1.0, attribution "Bron: Digitaal Vlaanderen".
   - Across the borders: ON/ON-006 La Croix Scaille extends into France (IGN LiDAR HD, Licence Ouverte 2.0, "© IGN"), and ON/ON-009 Iverst into Germany (Geobasis NRW DGM1, dl-de/zero-2-0, no attribution required).
+* **S5**  
+  Geodetska uprava Republike Slovenije (GURS) Digitalni model reliefa (DMR1), 1 m
+* **SM**  
+  Lantmäteriet Markhöjdmodell Nedladdning (dtm-cog) 1m
 * **SP**  
   1 m resolution Digital Terrain Model (NMT) from the Head Office of Geodesy and Cartography (GUGiK), derived from LiDAR surveys (EVRF2007 vertical reference)
 * **VE, VO, VY2**  
